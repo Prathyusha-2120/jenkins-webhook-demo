@@ -17,7 +17,7 @@ pipeline {
 
         stage('Execute') {
             steps {
-                bat 'python test.py'
+                bat '"C:\\Users\\Srinivas ND\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\python.exe" test.py'
             }
         }
     }
